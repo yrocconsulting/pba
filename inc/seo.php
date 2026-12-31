@@ -40,7 +40,7 @@ add_action(
  */
 function pba_meta_description() {
 	if ( is_front_page() ) {
-		return 'Guided bass fishing on Percy Priest Lake near Nashville, TN with live forward-facing sonar. Half day $550, full day $950 per boat for 1-2 anglers. $150 deposit secures your date.';
+		return 'Guided bass fishing on Percy Priest Lake near Nashville, TN with live forward-facing sonar. Half day $400, full day $700 per boat for 1-2 anglers. $150 deposit secures your date.';
 	}
 	if ( is_singular() && has_excerpt() ) {
 		return wp_strip_all_tags( get_the_excerpt() );

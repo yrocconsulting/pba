@@ -12,7 +12,7 @@ def vid(name):
 alt = lambda i: media[i].get("alt_text") or "Bass caught on a Premier Bass Adventures guided fishing trip on Percy Priest Lake"
 
 HERO_VIDEO, HERO_POSTER, CREW = 161, 162, 100
-CATCHES = [99, 10, 13, 24, 57, 31, 12, 65, 45, 32, 62, 42, 25, 69, 8, 53, 30, 16, 22, 49, 59, 71, 9, 75]
+CATCHES = [178, 177, 99, 10, 13, 24, 57, 31, 12, 65, 45, 32, 62, 42, 25, 69, 8, 53, 30, 16, 22, 49, 59, 71, 9, 75]
 
 def p(text, cls=None):
     if cls:
@@ -78,13 +78,13 @@ def trips_section(anchor="trips", book="#book"):
         group("".join([
             card("Half Day", "About 4 hours &middot; Morning or afternoon",
                  ["Perfect first trip, or a quick hit before work", "Great for kids and new anglers", "Fished on the pattern that&rsquo;s hot right now"],
-                 "Book a half day", "$550", book=book),
+                 "Book a half day", "$400", book=book),
             card("Full Day", "About 8 hours &middot; Sunrise start",
                  ["Cover more water and run more patterns", "Your best shot at a personal-best bass", "Ideal for serious anglers and tournament prep"],
-                 "Book a full day", "$950", feature=True, book=book),
+                 "Book a full day", "$700", feature=True, book=book),
             card("Night Trip", "4 hours &middot; Starts 6&ndash;8 PM &middot; From May",
                  ["Beat the heat and the daytime boat traffic", "Big summer bass feed after dark", "Limited availability. Call for details"],
-                 "Call for night trips", "$550", book=book, extra_cls="pba-card--night", badge="Limited availability", href="tel:+16153101058"),
+                 "Call for night trips", "$400", book=book, extra_cls="pba-card--night", badge="Limited availability", href="tel:+16153101058"),
         ]), "pba-trips pba-trips--3"),
         p("<strong>$150 deposit</strong> secures your date <span>&middot;</span> Any trip", "pba-included pba-deposit pba-reveal"),
         p("<strong>On board:</strong> Rigged bass boat <span>&middot;</span> Live forward-facing sonar <span>&middot;</span> Rods, reels &amp; tackle <span>&middot;</span> Photos of every catch", "pba-included pba-reveal"),
@@ -180,8 +180,8 @@ FAQ = [
     ("Do I need a fishing license?", "Yes. Tennessee requires a fishing license for anglers 13 and older. You can buy one online from the Tennessee Wildlife Resources Agency (TWRA) in a few minutes."),
     ("What should I bring?", "Your license, sunglasses, sunscreen, layers or rain gear for the season, and food and drinks for the day. Rods, reels and tackle are on the boat."),
     ("Where do we meet?", "Trips launch from a boat ramp on Percy Priest Lake. We send the exact ramp and start time when we confirm your trip."),
-    ("How much does a trip cost?", "A half-day guided trip is $550 and a full-day guided trip is $950. Prices are per boat, for 1 or 2 anglers. A $150 deposit secures your date, for either trip."),
-    ("Do you offer night trips?", "Yes. Night trips run from May through the summer, with limited availability. They&rsquo;re 4 hours, starting between 6 and 8 PM, and the same price as a half day: $550 per boat for 1 or 2 anglers, with the same $150 deposit. Call or text (615) 310-1058 for details and open dates."),
+    ("How much does a trip cost?", "A half-day guided trip is $400 and a full-day guided trip is $700. Prices are per boat, for 1 or 2 anglers. A $150 deposit secures your date, for either trip."),
+    ("Do you offer night trips?", "Yes. Night trips run from May through the summer, with limited availability. They&rsquo;re 4 hours, starting between 6 and 8 PM, and the same price as a half day: $400 per boat for 1 or 2 anglers, with the same $150 deposit. Call or text (615) 310-1058 for details and open dates."),
     ("How do I book?", "Send a request with the form below or call or text (615) 310-1058. Once we confirm your date, a $150 deposit locks it in."),
 ]
 

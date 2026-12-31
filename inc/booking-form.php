@@ -99,9 +99,9 @@ function pba_render_booking_form() {
 
 		<fieldset class="pba-form__trip">
 			<legend>Choose your trip</legend>
-			<label class="pba-radio"><input type="radio" name="trip" value="Half Day" checked><span><b>Half Day</b><small>$550 &middot; ~4 hours on the water</small></span></label>
-			<label class="pba-radio"><input type="radio" name="trip" value="Full Day"><span><b>Full Day</b><small>$950 &middot; ~8 hours on the water</small></span></label>
-			<label class="pba-radio"><input type="radio" name="trip" value="Night Trip"><span><b>Night</b><small>$550 &middot; 4 hrs, 6&ndash;8 PM start</small></span></label>
+			<label class="pba-radio"><input type="radio" name="trip" value="Half Day" checked><span><b>Half Day</b><small>$400 &middot; ~4 hours on the water</small></span></label>
+			<label class="pba-radio"><input type="radio" name="trip" value="Full Day"><span><b>Full Day</b><small>$700 &middot; ~8 hours on the water</small></span></label>
+			<label class="pba-radio"><input type="radio" name="trip" value="Night Trip"><span><b>Night</b><small>$400 &middot; 4 hrs, 6&ndash;8 PM start</small></span></label>
 		</fieldset>
 
 		<div class="pba-form__row">
@@ -137,7 +137,7 @@ function pba_render_booking_form() {
 			<textarea name="message" rows="4"></textarea>
 		</label>
 		<button type="submit" class="wp-element-button pba-btn">Request my trip</button>
-		<p class="pba-form__fine">No payment now. Once we confirm your date, a $150 deposit secures it. $550 / $950 per boat, 1&ndash;2 anglers.</p>
+		<p class="pba-form__fine">No payment now. Once we confirm your date, a $150 deposit secures it. $400 / $700 per boat, 1&ndash;2 anglers.</p>
 	</form>
 	<?php
 	return ob_get_clean();

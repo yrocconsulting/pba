@@ -88,7 +88,7 @@ add_action(
 			'description' => 'Guided largemouth and smallmouth bass fishing trips on Percy Priest Lake near Nashville, Tennessee. Largemouth, smallmouth and spotted bass, plus the occasional striped bass. Half-day and full-day trips priced per boat for 1 or 2 anglers; a $150 deposit secures the date. All skill levels welcome.',
 			'url'         => home_url( '/' ),
 			'telephone'   => '+1-615-310-1058',
-			'priceRange'  => '$550–$950',
+			'priceRange'  => '$400–$700',
 			'address'     => array(
 				'@type'           => 'PostalAddress',
 				'addressLocality' => 'College Grove',
@@ -115,9 +115,9 @@ add_action(
 				),
 			),
 			'makesOffer'  => array(
-				$offer( 'Half-Day Guided Bass Fishing Trip', 'About 4 hours of guided bass fishing on Percy Priest Lake. Price is per boat for 1 or 2 anglers.', '550' ),
-				$offer( 'Full-Day Guided Bass Fishing Trip', 'About 8 hours of guided bass fishing on Percy Priest Lake. Price is per boat for 1 or 2 anglers.', '950' ),
-				$offer( 'Summer Night Bass Fishing Trip', 'Four-hour guided night bass fishing trip on Percy Priest Lake, May through summer, starting between 6 and 8 PM; limited availability. Same price as a half day, per boat for 1 or 2 anglers.', '550' ),
+				$offer( 'Half-Day Guided Bass Fishing Trip', 'About 4 hours of guided bass fishing on Percy Priest Lake. Price is per boat for 1 or 2 anglers.', '400' ),
+				$offer( 'Full-Day Guided Bass Fishing Trip', 'About 8 hours of guided bass fishing on Percy Priest Lake. Price is per boat for 1 or 2 anglers.', '700' ),
+				$offer( 'Summer Night Bass Fishing Trip', 'Four-hour guided night bass fishing trip on Percy Priest Lake, May through summer, starting between 6 and 8 PM; limited availability. Same price as a half day, per boat for 1 or 2 anglers.', '400' ),
 			),
 		);
 

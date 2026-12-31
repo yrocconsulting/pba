@@ -39,7 +39,7 @@ def section(eyebrow, title, lede, body, anchor=None, alt=False):
     return group(intro + body, cls, tag="section", anchor=anchor)
 
 
-def cta_band(title="Ready when they&rsquo;re <em>biting</em>.", lede="Half day $550 &middot; Full day $950 &middot; Per boat, 1&ndash;2 anglers &middot; $150 deposit secures your date."):
+def cta_band(title="Ready when they&rsquo;re <em>biting</em>.", lede="Half day $400 &middot; Full day $700 &middot; Per boat, 1&ndash;2 anglers &middot; $150 deposit secures your date."):
     return group(h(title) + p(lede, "pba-cta__lede")
                  + buttons(button("Book a trip", BOOK), button("Call or text (615) 310-1058", "tel:+16153101058", outline=True)),
                  "pba-cta", tag="section")
@@ -78,7 +78,7 @@ EXTRA_FAQ = [
 SKIP = {41, 54, 61, 63, 36, 142}  # near-duplicates + the social share graphic
 GALLERY = [i for i in sorted(media, reverse=True)
            if media[i]["media_type"] == "image"
-           and not media[i]["source_url"].rsplit("/", 1)[-1].startswith("pba-")
+           and (not media[i]["source_url"].rsplit("/", 1)[-1].startswith("pba-") or media[i]["source_url"].rsplit("/", 1)[-1].startswith("pba-catch-"))
            and i not in SKIP]
 
 PAGES = []
@@ -91,7 +91,7 @@ def page(slug, title, excerpt, blocks):
 
 
 page("trips", "Trips & Rates",
-     "Guided bass fishing trips on Percy Priest Lake: half day $550, full day $950, summer night trips $550, per boat for 1 or 2 anglers. $150 deposit secures your date.",
+     "Guided bass fishing trips on Percy Priest Lake: half day $400, full day $700, summer night trips $400, per boat for 1 or 2 anglers. $150 deposit secures your date.",
      [
          subhero("Guided bass trips", "Trips &amp; <em>rates</em>.",
                  "Half day, full day and limited summer night trips on Percy Priest Lake. One price per boat for 1 or 2 anglers, and a $150 deposit secures your date."),
@@ -148,7 +148,7 @@ page("faq", "FAQ",
      ])
 
 page("book", "Book a Trip",
-     "Book a guided bass fishing trip on Percy Priest Lake. Half day $550, full day $950, per boat for 1 or 2 anglers. $150 deposit secures your date.",
+     "Book a guided bass fishing trip on Percy Priest Lake. Half day $400, full day $700, per boat for 1 or 2 anglers. $150 deposit secures your date.",
      [
          subhero("Book a trip", "Lock in your <em>date</em>.", "Send a request and we&rsquo;ll confirm your date and meeting spot. A $150 deposit secures it.", ctas=False),
          book_section(),
