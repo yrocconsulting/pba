@@ -29,10 +29,15 @@ add_action(
 			'pba_inquiry',
 			array(
 				'labels'          => array(
-					'name'          => 'Trip Requests',
-					'singular_name' => 'Trip Request',
-					'menu_name'     => 'Trip Requests',
-					'all_items'     => 'All Trip Requests',
+					'name'          => 'Bookings',
+					'singular_name' => 'Booking',
+					'menu_name'     => 'Bookings',
+					'all_items'     => 'All Bookings',
+					'add_new'       => 'Add Booking',
+					'add_new_item'  => 'Add Booking',
+					'edit_item'     => 'Booking',
+					'search_items'  => 'Search Bookings',
+					'not_found'     => 'No bookings yet.',
 				),
 				'public'          => false,
 				'show_ui'         => true,
@@ -42,7 +47,6 @@ add_action(
 				'menu_position'   => 3,
 				'supports'        => array( 'title', 'editor' ),
 				'capability_type' => 'post',
-				'capabilities'    => array( 'create_posts' => 'do_not_allow' ),
 				'map_meta_cap'    => true,
 			)
 		);
@@ -203,14 +207,18 @@ function pba_handle_booking() {
 	}
 	$body = implode( "\n", $lines );
 
-	wp_insert_post(
+	$post_id = wp_insert_post(
 		array(
-			'post_type'    => 'pba_inquiry',
-			'post_status'  => 'private',
-			'post_title'   => sprintf( '%s · %s · %s', $f['name'], $f['trip'], $f['date'] ? $f['date'] : 'date TBD' ),
-			'post_content' => $body,
+			'post_type'   => 'pba_inquiry',
+			'post_status' => 'private',
+			'post_title'  => sprintf( '%s · %s · %s', $f['name'], $f['trip'], $f['date'] ? $f['date'] : 'date TBD' ),
 		)
 	);
+	if ( $post_id && ! is_wp_error( $post_id ) && function_exists( 'pba_booking_save_fields' ) ) {
+		pba_booking_save_fields( $post_id, array_merge( $f, array( 'kind' => 'Trip request', 'source' => 'Website' ) ) );
+		update_post_meta( $post_id, '_pba_status', 'new' );
+		$body .= "\n\nView and track this request:\n" . admin_url( 'post.php?post=' . $post_id . '&action=edit' );
+	}
 
 	$to      = get_option( 'pba_booking_email' );
 	$to      = is_email( $to ) ? $to : get_option( 'admin_email' );
